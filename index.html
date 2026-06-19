@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Brasil</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/a60b0a5908.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <!--left icons-->
+      <div class="left"><i class="fa-solid fa-mug-saucer"></i> Cafe Brasil</div>
+
+<button class="dark-toggle" type="button">
+  🌙
+</button>
+
+         <button class="menu-toggle" type="button"> 
+    <i class="fa-solid fa-bars"></i>
+  </button>
+
+      <!--Menu right-->
+    <div class="right">
+  <a href="#menu">Menu</a>
+  <a href="#story">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#location">Location</a>
+  <a href="#contact">Contact</a>
+</div>
+    </nav>
+    <section class="content">
+      <h1>Welcome to Cafe Brasil</h1>
+      <h2>Where every cup tells a story</h2>
+    <a href="#menu" class="hero-button">View Menu</a>
+    </section>
+
+    <!--centre text-->
+
+    <div class="centre">
+      <h2 class="centre-h2">Our Signature Drinks</h2>
+      <p>Handcrafted with care using the finest beans from around the world</p>
+    </div>
+
+    <div class="menu-filter">
+  <button data-filter="all"  class="active">All</button>
+  <button data-filter="hot">Hot Coffee</button>
+  <button data-filter="cold">Cold Coffee</button>
+  <button data-filter="snack">Snacks</button>
+</div>
+
+
+
+   <div class="menu-container" id="menu">
+  <article class="menu-item" data-category="hot">
+    <img src="imagens/foto2.jpg" alt="Signature latte" />
+    <div class="menu-text">
+      <h3>Signature Latte</h3>
+      <p>A smooth espresso with steamed milk and a touch of homemade vanilla.</p>
+      <span>£5.50</span>
+    </div>
+  </article>
+
+  <article class="menu-item" data-category="hot">
+    <img src="imagens/foto3.jpg" alt="Espresso coffee" />
+    <div class="menu-text">
+      <h3>Brazilian Espresso</h3>
+      <p>Rich, bold and intense coffee made with carefully roasted Brazilian beans.</p>
+      <span>£3.50</span>
+    </div>
+  </article>
+
+  <article class="menu-item" data-category="hot">
+    <img src="imagens/foto4.jpg" alt="Creamy latte coffee" />
+    <div class="menu-text">
+      <h3>Creamy Latte</h3>
+      <p>A warm and velvety latte finished with soft milk foam for a comforting taste.</p>
+      <span>£5.25</span>
+    </div>
+  </article>
+
+  <article class="menu-item" data-category="cold">
+    <img src="imagens/foto6.jpg" alt="Cold brew coffee" />
+    <div class="menu-text">
+      <h3>Cold Brew</h3>
+      <p>Slow-brewed coffee served cold, with a smooth flavour and low bitterness.</p>
+      <span>£4.75</span>
+    </div>
+  </article>
+
+  <article class="menu-item" data-category="cold">
+    <img src="imagens/foto7.jpg" alt="Iced latte coffee" />
+    <div class="menu-text">
+      <h3>Iced Latte</h3>
+      <p>Chilled espresso poured over ice with cold milk for a fresh and creamy drink.</p>
+      <span>£4.95</span>
+    </div>
+  </article>
+
+  <article class="menu-item" data-category="snack">
+    <img src="imagens/foto8.jpg" alt="Butter croissant" />
+    <div class="menu-text">
+      <h3>Butter Croissant</h3>
+      <p>A golden, flaky croissant baked fresh and perfect alongside your coffee.</p>
+      <span>£3.25</span>
+    </div>
+  </article>
+</div>
+
+    <section class="story" id="story">
+      <div class="story-text">
+        <h2>Our story</h2>
+        <p>
+          Founded in 2020, Cafe Brasil started with a simple mission: to create
+          a welcoming space where community and quality coffee come together. We
+          source our beans directly from sustainable farms and roast them in
+          small batches to ensure the perfect flavor. Our baristas are
+          passionate artisans who take pride in every cup they craft. Whether
+          you're here for a quick espresso or settling in with a book, we're
+          committed to making your experience exceptional.
+        </p>
+      </div>
+
+      <div class="story-image">
+        <img src="imagens/foto5.jpg" alt="Cafe Brasil shop" />
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+  <h2>Our Gallery</h2>
+  <p>A little look inside Cafe Brasil</p>
+
+  <div class="gallery-container">
+    <img src="imagens/foto9.jpg" alt="Coffee at Cafe Brasil" />
+    <img src="imagens/foto10.jpg" alt="Espresso at Cafe Brasil" />
+    <img src="imagens/foto11.jpg" alt="Latte cream at Cafe Brasil" />
+    <img src="imagens/foto12.jpg" alt="Cold brew coffee" />
+    <img src="imagens/foto13.jpg" alt="Iced latte coffee" />
+    <img src="imagens/foto14.jpg" alt="Croissant with coffee" />
+  </div>
+</section>
+
+<div class="lightbox">
+  <span class="close-lightbox">&times;</span>
+  <img src="" alt="Gallery image" class="lightbox-img" />
+</div>
+     
+<section class="reviews" id="reviews">
+  <h2>What Our Customers Say</h2>
+  <p class="reviews-intro">Lovely words from our coffee lovers</p>
+
+  <div class="reviews-container">
+    <article class="review-card">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+
+      <p>
+        "The coffee is amazing and the place feels so warm and welcoming."
+      </p>
+      <h4>Maria S.</h4>
+    </article>
+
+    <article class="review-card">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+
+      <p>
+        "Best latte I have had in ages. Beautiful place to relax."
+      </p>
+      <h4>James R.</h4>
+    </article>
+
+    <article class="review-card">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+
+      <p>
+        "Friendly staff, fresh pastries, and perfect Brazilian coffee."
+      </p>
+      <h4>Ana P.</h4>
+    </article>
+  </div>
+</section>
+
+
+    <h2 class="visit-us"  id="location">Visit Us</h2>
+
+<div class="map-container">
+  <iframe
+    src="https://www.google.com/maps?q=London%20coffee%20shop&output=embed"
+    title="Cafe Brasil location map"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</div>
+
+    <section class="contact" id="contact">
+      
+      <div class="contact-div">
+        <h4>Location</h4>
+        <p>123 Coffee Street Downtown, CA 94102</p>
+      </div>
+
+      <div class="contact-div">
+        <h4>Hours</h4>
+        <p>Monday - Friday: 7am - 8pm</p>
+        <p>Saturday - Sunday: 7am - 9pm</p>
+        <p id="open-status"></p>
+      </div>
+
+
+
+      <div class="contact-div">
+        <h4>Get in Touch</h4>
+        <i class="fa-solid fa-phone"></i>
+        (555) 123-4567 <br />
+        <i class="fa-regular fa-envelope"></i>
+        hello@cafebrasil.com
+    </div>
+
+<form class="contact-form">
+  <input type="text" id="name" placeholder="Your name" />
+  <small class="error-message" id="name-error"></small>
+
+  <input type="email" id="email" placeholder="Your email" />
+  <small class="error-message" id="email-error"></small>
+
+  <textarea id="message" placeholder="Your message"></textarea>
+  <small class="error-message" id="message-error"></small>
+
+  <button type="submit">Send Message</button>
+
+  <p id="form-message"></p>
+</form>
+    </section>
+
+
+
+<footer class="footer">
+  <p>© 2026 Cafe Brasil. All rights reserved.</p>
+  <div class="socials">
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-facebook"></i>
+    <i class="fa-brands fa-tiktok"></i>
+  </div>
+</footer>
+
+    <button id="back-to-top">↑</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
